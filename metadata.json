@@ -1,0 +1,5 @@
+{
+  "name": "RetailIQ - AI Decision Platform",
+  "description": "A minimal viable platform for retail business intelligence. Upload sales data, visualize KPIs, and generate AI-driven strategic insights using Gemini 2.5.",
+  "requestFramePermissions": []
+}
